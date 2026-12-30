@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R1",
+    "citation": "M. B. Plenio and P. L. Knight, The Quantum Jump Approach to Dissipative Dynamics in Quantum Optics, v1",
+    "url": "https://arxiv.org/abs/quant-ph/9702007v1",
+    "context": "section IV, develops the conditioning on counts and no counts."
+  },
+  {
+    "id": "R2",
+    "citation": "Thiel et al., Generation of Symmetric Dicke States of Remote Qubits with Linear Optics",
+    "url": "https://arxiv.org/abs/quant-ph/0703137",
+    "context": "use interfering emission alternatives and polarization analysis. The adaptive upper bound here addresses independent two-level jumps stopped after k records in a complete balanced basis."
+  },
+  {
+    "id": "R3",
+    "citation": "Dicke-Counting-Entanglement",
+    "url": "https://github.com/GoGoKo699/Dicke-Counting-Entanglement",
+    "context": "starts with collective decay and asks what counting certifies. [Fluorescence-Interference-Codes](https://github.com/GoGoKo699/Fluorescence-Interference-Codes) protects a payload after an emission. Neither supplies an optimum for preparing a symmetric state by a sequence of independent emissions."
+  },
+  {
+    "id": "R4",
+    "citation": "Fluorescence-Interference-Codes",
+    "url": "https://github.com/GoGoKo699/Fluorescence-Interference-Codes",
+    "context": "protects a payload after an emission. Neither supplies an optimum for preparing a symmetric state by a sequence of independent emissions."
+  }
+]
