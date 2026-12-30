@@ -1,0 +1,12 @@
+# How often can fluorescence herald an exact Dicke state?
+
+Collect every photon from n independent excited atoms. A lossless balanced interferometer can change after every count. If n > 4(k−1), the best chance of stopping at an exact k-hole Dicke state after local phase corrections is k! / n^(k−1). Accepting repeated clicks in the same Fourier port attains the bound. Feedback cannot add a second successful continuation at any step.
+
+- Question, hypotheses and conventions: science/model.md
+- Argument and limits: science/result.md
+- Attribution and earlier results: references/README.md
+- Entry from the literature: learning/BRIDGE.md
+- Dependencies and study questions: learning/MILESTONES.md
+- Reproduction: verification/README.md and verification/verify.py
+
+Replace a list of detector outcomes by a product of lowering operators. The no-count evolution becomes scalar at fixed excitation number. A pair of compatible rows then imposes an algebraic constraint that is invisible to the single-click intensity.
