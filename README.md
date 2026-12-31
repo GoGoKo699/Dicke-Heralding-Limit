@@ -4,6 +4,10 @@ Collect every photon from n independent excited atoms. A lossless balanced inter
 
 [Physical setting and result](science/model.md) · [Derivation](science/result.md) · [Related work](references/README.md)
 
+## [First-photon memory for a dark state](science/first-photon-memory.md)
+
+Full heralding yield requires and suffices with 2k−2 memory levels across the first delay for N ≥ 4k−2. At k = 3 and N = 10 the minimum is four. The [joint analysis](science/first-photon-memory.md) connects this model with [Spin-Wave-Dark-Codes](https://github.com/GoGoKo699/Spin-Wave-Dark-Codes).
+
 ## How to study the result
 
 Replace a list of detector outcomes by a product of lowering operators. The no-count evolution becomes scalar at fixed excitation number. A pair of compatible rows then imposes an algebraic constraint that is invisible to the single-click intensity.
