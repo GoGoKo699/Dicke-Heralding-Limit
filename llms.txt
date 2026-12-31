@@ -10,3 +10,5 @@ Collect every photon from n independent excited atoms. A lossless balanced inter
 - Reproduction: verification/README.md and verification/verify.py
 
 Replace a list of detector outcomes by a product of lowering operators. The no-count evolution becomes scalar at fixed excitation number. A pair of compatible rows then imposes an algebraic constraint that is invisible to the single-click intensity.
+
+Two clicks with no rejected records: science/mean-fidelity.md and verification/check_mean_fidelity.py. The limit compares global balanced optics with bounded-speed local preparation.

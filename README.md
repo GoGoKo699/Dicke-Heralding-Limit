@@ -8,6 +8,10 @@ Collect every photon from n independent excited atoms. A lossless balanced inter
 
 Full heralding yield requires and suffices with 2k−2 memory levels across the first delay for N ≥ 4k−2. At k = 3 and N = 10 the minimum is four. The [joint analysis](science/first-photon-memory.md) connects this model with [Spin-Wave-Dark-Codes](https://github.com/GoGoKo699/Spin-Wave-Dark-Codes).
 
+## What if we keep every outcome?
+
+After two photons the optimal mean squared overlap tends to **one half** along powers of two, even though exact heralding succeeds at most 2/n of the time. The [adaptive optical bound](science/mean-fidelity.md) counts every outcome. [Dicke-Preparation-Fidelity](https://github.com/GoGoKo699/Dicke-Preparation-Fidelity) gives the fixed Walsh construction and compares the result with local preparation.
+
 ## How to study the result
 
 Replace a list of detector outcomes by a product of lowering operators. The no-count evolution becomes scalar at fixed excitation number. A pair of compatible rows then imposes an algebraic constraint that is invisible to the single-click intensity.
