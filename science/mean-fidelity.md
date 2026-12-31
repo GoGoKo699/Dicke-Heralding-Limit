@@ -27,7 +27,7 @@ The last square root comes from the total rate after the first jump. Summing squ
 Let f be the unit-modulus site corrections. Put
 
 ```math
-A=\sum_{i<j}(z_i+z_j)f_i f_j .
+A=\sum_{i\lt j}(z_i+z_j)f_i f_j .
 ```
 
 The contribution of this port to F is |A|² divided by the product of n²(n−1) and the number of unordered pairs. Write z as the entrywise exponential of twice an imaginary angle, with real angles θ. Set
