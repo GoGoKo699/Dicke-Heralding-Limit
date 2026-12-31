@@ -45,3 +45,7 @@ Use the [proof](../science/result.md) and [finite examples](../verification/READ
 ## Applying the final milestone to [first-photon memory for a dark state](../science/first-photon-memory.md)
 
 Use John Watrous, [*The Theory of Quantum Information*, chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) (Cambridge, 2018) for the relation between channels, measurement effects and outcome probabilities. Derive the compressed success effect on the distinct-emitter subspace, then test a rank-three first instrument. Compare your calculation with the [finite check](../verification/check_first_photon_memory.py).
+
+## A second use of step 30
+
+Combine steps 5, 9 and 16. Derive the port probabilities in [the mean score](../science/mean-fidelity.md) before normalizing the conditional state. Use [Aulbach’s normalization](BRIDGE.md) to reproduce the eight-site example and test the effect of rotating two rows.
