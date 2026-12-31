@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'c5d509a1983214f68501e086fe7abd35682232ae'
+      CAPTURE_REVISION: '8366e2a37dac926f03cfc69c69a62daa1266085b'
       PROOF_PAGE: 'science/mean-fidelity.md'
     steps:
       - name: Check out validation helper source
